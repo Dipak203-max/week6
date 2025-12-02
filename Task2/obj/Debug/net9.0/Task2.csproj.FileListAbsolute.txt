@@ -1,0 +1,14 @@
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task2/bin/Debug/net9.0/Task2
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task2/bin/Debug/net9.0/Task2.deps.json
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task2/bin/Debug/net9.0/Task2.runtimeconfig.json
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task2/bin/Debug/net9.0/Task2.dll
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task2/bin/Debug/net9.0/Task2.pdb
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task2/obj/Debug/net9.0/Task2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task2/obj/Debug/net9.0/Task2.AssemblyInfoInputs.cache
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task2/obj/Debug/net9.0/Task2.AssemblyInfo.cs
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task2/obj/Debug/net9.0/Task2.csproj.CoreCompileInputs.cache
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task2/obj/Debug/net9.0/Task2.dll
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task2/obj/Debug/net9.0/refint/Task2.dll
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task2/obj/Debug/net9.0/Task2.pdb
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task2/obj/Debug/net9.0/Task2.genruntimeconfig.cache
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task2/obj/Debug/net9.0/ref/Task2.dll

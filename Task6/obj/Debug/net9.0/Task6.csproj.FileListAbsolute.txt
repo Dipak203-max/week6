@@ -1,0 +1,14 @@
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task6/bin/Debug/net9.0/Task6
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task6/bin/Debug/net9.0/Task6.deps.json
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task6/bin/Debug/net9.0/Task6.runtimeconfig.json
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task6/bin/Debug/net9.0/Task6.dll
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task6/bin/Debug/net9.0/Task6.pdb
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task6/obj/Debug/net9.0/Task6.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task6/obj/Debug/net9.0/Task6.AssemblyInfoInputs.cache
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task6/obj/Debug/net9.0/Task6.AssemblyInfo.cs
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task6/obj/Debug/net9.0/Task6.csproj.CoreCompileInputs.cache
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task6/obj/Debug/net9.0/Task6.dll
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task6/obj/Debug/net9.0/refint/Task6.dll
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task6/obj/Debug/net9.0/Task6.pdb
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task6/obj/Debug/net9.0/Task6.genruntimeconfig.cache
+/Users/dipaktolangi/Desktop/3rd Year/Application Development/week6/workshop6/Task6/obj/Debug/net9.0/ref/Task6.dll
